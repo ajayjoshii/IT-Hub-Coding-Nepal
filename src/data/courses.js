@@ -40,6 +40,7 @@ export const courses = [
     duration: "1.5 months",
     shift: "Morning",
   },
+
   {
     id: 6,
     title: "Cybersecurity",
@@ -48,4 +49,5 @@ export const courses = [
     duration: "6 months",
     shift: "Evening",
   },
+  
 ];

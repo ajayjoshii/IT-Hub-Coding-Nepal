@@ -8,17 +8,17 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-blue-700 text-white px-5 py-4 sticky top-0 z-50 shadow-md">
-
+    <nav className="bg-blue-700 text-white px-3 py-0.5 sticky top-0 z-50 shadow-md">
       {/* Top Bar */}
       <div className="flex justify-between items-center">
+
+        {/* Logo */}
         <Link to="/" className="flex items-center gap-3">
           <img
             src="/Image.png"
             alt="Nepal IT Hub Logo"
             className="w-17 h-10 rounded-md shadow-md"
           />
-          <span className="text-2xl font-bold">Nepal IT Hub</span>
         </Link>
 
         {/* Desktop Menu */}
@@ -28,21 +28,36 @@ export default function Navbar() {
           <AuthButton showLogin={showLogin} />
         </div>
 
-        {/* Mobile Hamburger */}
-        <button
-          className="md:hidden text-2xl"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle menu"
-        >
-          {menuOpen ? <FaTimes /> : <FaBars />}
-        </button>
+        {/* Mobile Menu Hamburger + SearchBar */}
+        <div className="flex items-center gap-3 md:hidden">
+          {/* Search Bar */}
+          <div className="w-full">
+            <SearchBar />
+          </div>
+
+          {/* Hamburger Button */}
+          <button
+            className="text-2xl"
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle menu"
+          >
+            {menuOpen ? <FaTimes /> : <FaBars />}
+          </button>
+        </div>
       </div>
+
+
+
+
+
+
+
+
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden mt-4 bg-blue-600 rounded-xl p-5 space-y-4 animate-slideDown">
+        <div className="md:hidden mt-2 bg-blue-600 rounded-xl p-5 space-y-4 animate-slideDown">
           <NavLinks mobile closeMenu={() => setMenuOpen(false)} />
-          <SearchBar />
           <AuthButton showLogin={showLogin} full closeMenu={() => setMenuOpen(false)} />
         </div>
       )}
@@ -61,10 +76,18 @@ function NavLinks({ mobile = false, closeMenu }) {
 
   return (
     <>
-      <Link to="/" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>Home</Link>
-      <Link to="/about" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>About</Link>
-      <Link to="/courses" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>Courses</Link>
-      <Link to="/contact" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>Contact</Link>
+      <Link to="/" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>
+        Home
+      </Link>
+      <Link to="/about" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>
+        About
+      </Link>
+      <Link to="/courses" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>
+        Courses
+      </Link>
+      <Link to="/contact" onClick={closeMenu} className={`${baseClass} ${mobile && mobileClass}`}>
+        Contact
+      </Link>
     </>
   );
 }

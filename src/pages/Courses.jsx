@@ -146,14 +146,18 @@ export default function Courses() {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const searchQuery = location.state?.search || "";
+  // Get query from URL
+  const params = new URLSearchParams(location.search);
+  const searchQuery = params.get("search") || "";
 
-  const normalize = (text) =>
-    text.toLowerCase().replace(/\s+/g, "");
+  const normalize = (text) => text.toLowerCase();
 
+  // Match only words starting with the query
   const filteredCourses = searchQuery
     ? courses.filter((course) =>
-        normalize(course.title).includes(normalize(searchQuery))
+        course.title
+          .split(" ")
+          .some((word) => normalize(word).startsWith(normalize(searchQuery)))
       )
     : courses;
 
@@ -162,6 +166,12 @@ export default function Courses() {
       <h1 className="text-4xl md:text-5xl font-bold text-center text-blue-700 animate-fade-in-up">
         Our Courses
       </h1>
+
+      {searchQuery && filteredCourses.length === 0 && (
+        <p className="text-center text-red-500 text-lg font-semibold animate-fade-in-up">
+          No courses found for "{searchQuery}"
+        </p>
+      )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
         {filteredCourses.map((course, index) => (

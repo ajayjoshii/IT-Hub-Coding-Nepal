@@ -8,12 +8,14 @@ import Login from "./pages/Login.jsx";
 import Signup from "./pages/Signup.jsx";
 import Footer from "./components/Footer.jsx";
 import { ToastContainer } from 'react-toastify';
+import ScrollToTop from "./components/Scroll.jsx";
 function App() {
   return (
     <div className="flex flex-col min-h-screen">
 
       <Navbar />
       <div className="flex-grow">
+        <ScrollToTop />
 
         <Routes>
           <Route path="/" element={<Home />} />
