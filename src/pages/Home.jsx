@@ -44,7 +44,7 @@ export default function Home() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-center max-w-7xl mx-auto">
         <div className="space-y-4">
           <h1 className="text-4xl font-bold text-blue-700">Welcome to Nepal IT Hub</h1>
-          <p className="text-lg text-gray-700">
+          <p className="text-lg text-gray-700 text-justify">
             {readMore
               ? `Nepal IT Hub is the premier IT training institute offering top-notch courses in web development, app development, data science, and more.
                  Our expert trainers provide hands-on practical training and real-world projects to ensure you gain the skills needed to excel in the IT industry. 

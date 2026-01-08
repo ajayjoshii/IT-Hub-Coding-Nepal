@@ -16,20 +16,20 @@ export default function About() {
 
       {/* About Content */}
       <div className="max-w-4xl mx-auto text-gray-700 text-lg leading-relaxed space-y-6 animate-fade-in-up">
-        <p>
+        <p className="text-justify">
           <span className="font-semibold text-blue-700">Nepal IT Hub</span> is a
           leading IT training institute based in Kathmandu, Nepal. We specialize
           in delivering industry-focused education in web development, mobile
           app development, data science, and cybersecurity.
         </p>
 
-        <p>
+        <p className="text-justify">
           Our mission is to bridge the gap between academic learning and
           real-world IT careers by providing hands-on training, live projects,
           and mentorship from experienced professionals.
         </p>
 
-        <p>
+        <p className="text-justify">
           At Nepal IT Hub, we believe learning should be practical, engaging, and
           career-driven. Our programs are designed to help students and
           professionals confidently step into the global tech industry.
@@ -38,9 +38,9 @@ export default function About() {
 
       {/* Mission & Vision */}
       <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-        <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition animate-fade-in-up">
+        <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition animate-fade-in-up align-justify">
           <h2 className="text-2xl font-bold text-blue-700 mb-3">Our Mission</h2>
-          <p className="text-gray-700">
+          <p className="text-gray-700 text-justify">
             To provide high-quality, affordable IT education that equips learners
             with real-world skills, confidence, and career opportunities in the
             tech industry.
@@ -49,7 +49,7 @@ export default function About() {
 
         <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition animate-fade-in-up">
           <h2 className="text-2xl font-bold text-blue-700 mb-3">Our Vision</h2>
-          <p className="text-gray-700">
+          <p className="text-gray-700 text-justify">
             To become Nepal’s most trusted IT training hub, producing skilled
             professionals who contribute to innovation and digital growth
             globally.
