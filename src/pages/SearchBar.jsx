@@ -48,7 +48,7 @@ export default function SearchBar() {
           value={query}
           onChange={handleChange}
           placeholder="Search courses..."
-          className="w-full pl-10 pr-4 py-2 rounded-full border border-gray-300 shadow-sm text-white placeholder-white
+          className="w-50 pl-10 pr-4 py-1 rounded-full border border-gray-300 shadow-sm text-white placeholder-white
                      focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200"
         />
       </div>

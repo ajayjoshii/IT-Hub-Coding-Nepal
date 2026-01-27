@@ -15,7 +15,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3">
           <img
-            src="/Image.png"
+            src="/coding.png"
             alt="Nepal IT Hub Logo"
             className="w-17 h-10 rounded-md shadow-md"
           />
@@ -45,14 +45,6 @@ export default function Navbar() {
           </button>
         </div>
       </div>
-
-
-
-
-
-
-
-
 
       {/* Mobile Menu */}
       {menuOpen && (
