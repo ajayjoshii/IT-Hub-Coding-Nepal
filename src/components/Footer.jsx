@@ -6,7 +6,7 @@ function Footer() {
         <a href="https://www.tiktok.com/" target="_blank" className="hover:underline">Tiktok</a>
         <a href="https://www.instagram.com/" target="_blank" className="hover:underline">Instagram</a>
       </div>
-      <p className="text-center mt-4">&copy; 2025 Coding Nepal. All Rights Reserved.</p>
+      <p className="text-center mt-4">&copy; 2025 IT Hub | Coding Nepal. All Rights Reserved.</p>
     </footer>
   );
 }

@@ -9,33 +9,28 @@ export default function Navbar() {
 
   return (
     <nav className="bg-blue-700 text-white px-3 py-0.5 sticky top-0 z-50 shadow-md">
-      {/* Top Bar */}
       <div className="flex justify-between items-center">
 
-        {/* Logo */}
-        <Link to="/" className="flex items-center gap-3">
+        <Link to="/" className="flex items-center gap-1">
           <img
-            src="/coding.png"
-            alt="Nepal IT Hub Logo"
+            src="/logo.png"
+            alt="IT Hub | Coding Nepal"
             className="w-17 h-10 rounded-md shadow-md"
           />
+          <h1 className="text-sm text-center pr-10 pt-3 font-bold flex md:flex-col w-35 h-15 ">IT Hub | Coding Nepal</h1>
         </Link>
 
-        {/* Desktop Menu */}
         <div className="hidden md:flex gap-6 items-center">
           <NavLinks />
           <SearchBar />
           <AuthButton showLogin={showLogin} />
         </div>
 
-        {/* Mobile Menu Hamburger + SearchBar */}
         <div className="flex items-center gap-3 md:hidden">
-          {/* Search Bar */}
           <div className="w-full">
             <SearchBar />
           </div>
 
-          {/* Hamburger Button */}
           <button
             className="text-2xl"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -46,7 +41,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {menuOpen && (
         <div className="md:hidden mt-2 bg-blue-600 rounded-xl p-5 space-y-4 animate-slideDown">
           <NavLinks mobile closeMenu={() => setMenuOpen(false)} />
@@ -57,7 +51,6 @@ export default function Navbar() {
   );
 }
 
-/* ---------- Reusable Components ---------- */
 
 function NavLinks({ mobile = false, closeMenu }) {
   const baseClass =

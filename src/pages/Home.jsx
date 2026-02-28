@@ -298,16 +298,15 @@ export default function Home() {
   return (
     <div className="space-y-16 px-8 py-10">
 
-      {/* Hero Section */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-center max-w-7xl mx-auto">
         <div className="space-y-4">
-          <h1 className="text-4xl font-bold text-blue-700">Welcome to Coding Nepal</h1>
+          <h1 className="text-4xl font-bold text-blue-700">Welcome to IT Hub | Coding Nepal</h1>
           <p className="text-lg text-gray-700 text-justify">
             {readMore
-              ? `Coding Nepal is the premier IT training institute offering top-notch courses in web development, app development, data science, and more.
+              ? `IT Hub | Coding Nepal is the premier IT training institute offering top-notch courses in web development, app development, data science, and more.
                  Our expert trainers provide hands-on practical training and real-world projects to ensure you gain the skills needed to excel in the IT industry. 
                  We focus on industry-oriented curriculum, career guidance, and placement assistance for all students. Join us to learn the latest technologies, enhance your career opportunities, and become part of a growing IT community in Nepal.`
-              : `Coding Nepal is the premier IT training institute offering top-notch courses in web development, app development, data science, and more...`}
+              : `IT Hub | Coding Nepal is the premier IT training institute offering top-notch courses in web development, app development, data science, and more...`}
           </p>
           <div className="flex flex-wrap gap-4">
             <button
@@ -334,7 +333,6 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Services Section */}
       <div className="text-center">
         <h2 className="text-3xl font-semibold text-blue-700">Our Services</h2>
         <p className="text-gray-700 mt-2">
@@ -342,7 +340,6 @@ export default function Home() {
         </p>
       </div>
 
-      {/* Display Courses */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
         {courses.map((course) => (
           <div key={course.id} className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 transform hover:scale-105">
@@ -365,7 +362,6 @@ export default function Home() {
         ))}
       </div>
 
-      {/* Enroll Form */}
       <div id="enroll" className="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 mt-10">
         <h2 className="text-2xl font-bold mb-6 text-blue-700 text-center">Enroll in a Course</h2>
         <form className="space-y-5">
